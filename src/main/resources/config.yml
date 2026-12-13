@@ -1,0 +1,48 @@
+# cooldown / countdown in seconds before teleporting
+cooldown-seconds: 5
+
+# screen alert mode during countdown: "title", "actionbar", or "both"
+countdown-display: "title"
+
+# sound played on each countdown tick (5 -> 1)
+countdown-sound:
+  enabled: true
+  sound: BLOCK_NOTE_BLOCK_PLING
+  volume: 1.0
+  pitch: 1.2
+
+# sound played when teleport succeeds
+teleport-sound:
+  enabled: true
+  sound: ENTITY_ENDERMAN_TELEPORT
+  volume: 1.0
+  pitch: 1.0
+
+# auto respawn on death
+auto-respawn: true
+
+# Supports legacy (&a, &c...), hex (&#FFAA00, <#FFAA00>), and gradients (<gradient:#FFD700:#FF5500>...</gradient>)
+# Placeholders like %seconds% are NOT converted to small caps.
+messages:
+  prefix: "<gradient:#FFD700:#FF7700>ʟᴇᴍᴏɴ ꜱᴘᴀᴡɴ</gradient> &8» &r"
+  no-permission: "&#FF5555ʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ."
+  spawn-not-set: "&#FF5555ꜱᴘᴀᴡɴ ʟᴏᴄᴀᴛɪᴏɴ ɪꜱ ɴᴏᴛ ꜱᴇᴛ."
+  spawn-set: "&#55FF55ꜱᴘᴀᴡɴ ʟᴏᴄᴀᴛɪᴏɴ ʜᴀꜱ ʙᴇᴇɴ ꜱᴇᴛ."
+  spawn-deleted: "&#FFAA00ꜱᴘᴀᴡɴ ʟᴏᴄᴀᴛɪᴏɴ ʜᴀꜱ ʙᴇᴇɴ ᴅᴇʟᴇᴛᴇᴅ."
+  reloaded: "&#55FF55ᴄᴏɴꜰɪɢ ʀᴇʟᴏᴀᴅᴇᴅ."
+  already-teleporting: "&#FF5555ʏᴏᴜ ᴀʀᴇ ᴀʟʀᴇᴀᴅʏ ᴛᴇʟᴇᴘᴏʀᴛɪɴɢ."
+  teleported: "&#55FF55ᴛᴇʟᴇᴘᴏʀᴛᴇᴅ ᴛᴏ ꜱᴘᴀᴡɴ."
+  players-only: "&#FF5555ᴏɴʟʏ ᴘʟᴀʏᴇʀꜱ ᴄᴀɴ ᴜꜱᴇ ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ."
+  countdown-title: "<gradient:#FFD700:#FF5500>%seconds%</gradient>"
+  countdown-subtitle: "&7ᴛᴇʟᴇᴘᴏʀᴛɪɴɢ ᴛᴏ <gradient:#FFD700:#FF7700>ʟᴇᴍᴏɴ ꜱᴘᴀᴡɴ</gradient>..."
+  countdown-actionbar: "&7ᴛᴇʟᴇᴘᴏʀᴛɪɴɢ ɪɴ <gradient:#FFD700:#FF5500>%seconds%</gradient>..."
+
+# stored spawn location
+spawn:
+  enabled: false
+  world: world
+  x: 0.0
+  y: 64.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
